@@ -1,0 +1,6 @@
+{
+  "name": "Smart SMS Control",
+  "description": "Native Android hardware controller for ESP32 Smart SMS Controller over Bluetooth Classic SPP, Local Wi-Fi, and SMS with AES-256-GCM authenticated encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
